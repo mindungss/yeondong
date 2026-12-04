@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "domains": {
     "🤖 AI": {
       "issues": [
         {
           "word": "AI",
-          "count": 122
+          "count": 124
         },
         {
           "word": "딥페이크",
@@ -13,11 +13,11 @@
         },
         {
           "word": "피해자",
-          "count": 42
+          "count": 43
         },
         {
           "word": "경찰",
-          "count": 35
+          "count": 38
         },
         {
           "word": "검거",
@@ -32,15 +32,15 @@
           "count": 31
         },
         {
+          "word": "혐의",
+          "count": 30
+        },
+        {
           "word": "제작",
           "count": 29
         },
         {
           "word": "유포",
-          "count": 29
-        },
-        {
-          "word": "혐의",
           "count": 29
         },
         {
@@ -56,15 +56,19 @@
           "count": 25
         },
         {
+          "word": "사진",
+          "count": 25
+        },
+        {
+          "word": "체포",
+          "count": 25
+        },
+        {
           "word": "범죄",
-          "count": 22
+          "count": 23
         },
         {
           "word": "송치",
-          "count": 22
-        },
-        {
-          "word": "사진",
           "count": 22
         },
         {
@@ -72,11 +76,11 @@
           "count": 21
         },
         {
-          "word": "체포",
-          "count": 19
+          "word": "영상물",
+          "count": 16
         },
         {
-          "word": "영상물",
+          "word": "인식",
           "count": 16
         },
         {
@@ -104,6 +108,10 @@
           "count": 14
         },
         {
+          "word": "남성",
+          "count": 14
+        },
+        {
           "word": "사이버",
           "count": 13
         },
@@ -124,15 +132,15 @@
           "count": 12
         },
         {
+          "word": "미국",
+          "count": 12
+        },
+        {
           "word": "안경",
           "count": 11
         },
         {
           "word": "보안",
-          "count": 11
-        },
-        {
-          "word": "미국",
           "count": 11
         },
         {
@@ -156,7 +164,11 @@
           "count": 10
         },
         {
-          "word": "남성",
+          "word": "영장",
+          "count": 10
+        },
+        {
+          "word": "얼굴",
           "count": 10
         },
         {
@@ -177,6 +189,10 @@
         },
         {
           "word": "성적",
+          "count": 9
+        },
+        {
+          "word": "검찰",
           "count": 9
         },
         {
@@ -212,10 +228,6 @@
           "count": 7
         },
         {
-          "word": "검찰",
-          "count": 7
-        },
-        {
           "word": "남부",
           "count": 7
         },
@@ -244,7 +256,11 @@
           "count": 7
         },
         {
-          "word": "영장",
+          "word": "신청",
+          "count": 7
+        },
+        {
+          "word": "JSO",
           "count": 7
         },
         {
@@ -316,6 +332,10 @@
           "count": 6
         },
         {
+          "word": "LPR",
+          "count": 6
+        },
+        {
           "word": "보이스피싱",
           "count": 5
         },
@@ -325,10 +345,6 @@
         },
         {
           "word": "안면",
-          "count": 5
-        },
-        {
-          "word": "인식",
           "count": 5
         },
         {
@@ -385,22 +401,6 @@
         },
         {
           "word": "소형",
-          "count": 5
-        },
-        {
-          "word": "신청",
-          "count": 5
-        },
-        {
-          "word": "장비",
-          "count": 5
-        },
-        {
-          "word": "판단",
-          "count": 5
-        },
-        {
-          "word": "공무원",
           "count": 5
         }
       ],
@@ -811,15 +811,15 @@
       "issues": [
         {
           "word": "조직",
-          "count": 127
+          "count": 129
         },
         {
           "word": "체포",
-          "count": 102
+          "count": 107
         },
         {
           "word": "피해자",
-          "count": 97
+          "count": 98
         },
         {
           "word": "검거",
@@ -827,19 +827,19 @@
         },
         {
           "word": "범죄",
-          "count": 77
+          "count": 78
         },
         {
           "word": "압수",
-          "count": 75
+          "count": 78
         },
         {
           "word": "작전",
-          "count": 64
+          "count": 67
         },
         {
           "word": "대상",
-          "count": 60
+          "count": 61
         },
         {
           "word": "사기",
@@ -847,7 +847,7 @@
         },
         {
           "word": "사건",
-          "count": 57
+          "count": 58
         },
         {
           "word": "경찰",
@@ -862,24 +862,28 @@
           "count": 46
         },
         {
+          "word": "범행",
+          "count": 45
+        },
+        {
           "word": "송환",
           "count": 44
         },
         {
-          "word": "범행",
-          "count": 44
-        },
-        {
           "word": "요약",
-          "count": 41
+          "count": 42
         },
         {
           "word": "피해",
-          "count": 40
+          "count": 41
         },
         {
           "word": "조직원",
           "count": 40
+        },
+        {
+          "word": "자금",
+          "count": 35
         },
         {
           "word": "해외",
@@ -902,16 +906,16 @@
           "count": 32
         },
         {
-          "word": "자금",
-          "count": 32
-        },
-        {
           "word": "한국인",
           "count": 32
         },
         {
           "word": "현지",
-          "count": 31
+          "count": 32
+        },
+        {
+          "word": "스페인",
+          "count": 29
         },
         {
           "word": "kg",
@@ -922,15 +926,15 @@
           "count": 28
         },
         {
+          "word": "국가",
+          "count": 27
+        },
+        {
           "word": "착취",
           "count": 26
         },
         {
           "word": "국내",
-          "count": 26
-        },
-        {
-          "word": "국가",
           "count": 26
         },
         {
@@ -970,8 +974,12 @@
           "count": 21
         },
         {
-          "word": "스페인",
-          "count": 20
+          "word": "차량",
+          "count": 21
+        },
+        {
+          "word": "세탁",
+          "count": 21
         },
         {
           "word": "피의자",
@@ -1002,6 +1010,10 @@
           "count": 19
         },
         {
+          "word": "당국",
+          "count": 19
+        },
+        {
           "word": "UAE",
           "count": 18
         },
@@ -1014,14 +1026,6 @@
           "count": 18
         },
         {
-          "word": "차량",
-          "count": 18
-        },
-        {
-          "word": "세탁",
-          "count": 18
-        },
-        {
           "word": "한국",
           "count": 18
         },
@@ -1030,11 +1034,11 @@
           "count": 17
         },
         {
-          "word": "당국",
+          "word": "경찰청",
           "count": 17
         },
         {
-          "word": "경찰청",
+          "word": "검찰",
           "count": 16
         },
         {
@@ -1062,7 +1066,7 @@
           "count": 15
         },
         {
-          "word": "검찰",
+          "word": "VAT",
           "count": 15
         },
         {
@@ -1099,6 +1103,10 @@
         },
         {
           "word": "카자흐스탄",
+          "count": 11
+        },
+        {
+          "word": "동결",
           "count": 11
         },
         {
@@ -1146,10 +1154,6 @@
           "count": 9
         },
         {
-          "word": "VAT",
-          "count": 8
-        },
-        {
           "word": "운반",
           "count": 8
         },
@@ -1159,10 +1163,6 @@
         },
         {
           "word": "NCA",
-          "count": 8
-        },
-        {
-          "word": "동결",
           "count": 8
         },
         {
@@ -1437,67 +1437,67 @@
       "issues": [
         {
           "word": "마약",
-          "count": 291
+          "count": 298
         },
         {
           "word": "kg",
-          "count": 155
+          "count": 161
         },
         {
           "word": "압수",
-          "count": 136
+          "count": 145
         },
         {
           "word": "검거",
-          "count": 121
+          "count": 126
         },
         {
           "word": "유통",
-          "count": 98
+          "count": 108
         },
         {
           "word": "필로폰",
           "count": 97
         },
         {
-          "word": "적발",
-          "count": 91
+          "word": "구속",
+          "count": 96
         },
         {
-          "word": "구속",
-          "count": 91
+          "word": "적발",
+          "count": 93
         },
         {
           "word": "체포",
-          "count": 90
+          "count": 92
         },
         {
           "word": "코카인",
-          "count": 81
+          "count": 86
+        },
+        {
+          "word": "조직",
+          "count": 83
         },
         {
           "word": "반입",
           "count": 80
         },
         {
-          "word": "조직",
-          "count": 76
+          "word": "경로",
+          "count": 75
         },
         {
-          "word": "경로",
-          "count": 70
+          "word": "대상",
+          "count": 68
         },
         {
           "word": "사건",
-          "count": 65
+          "count": 67
         },
         {
           "word": "경찰",
           "count": 64
-        },
-        {
-          "word": "대상",
-          "count": 63
         },
         {
           "word": "국제",
@@ -1508,15 +1508,19 @@
           "count": 56
         },
         {
+          "word": "요약",
+          "count": 56
+        },
+        {
+          "word": "투약",
+          "count": 55
+        },
+        {
           "word": "밀수",
           "count": 54
         },
         {
-          "word": "요약",
-          "count": 54
-        },
-        {
-          "word": "투약",
+          "word": "국내",
           "count": 51
         },
         {
@@ -1524,28 +1528,24 @@
           "count": 48
         },
         {
-          "word": "국내",
-          "count": 48
+          "word": "피해자",
+          "count": 46
         },
         {
           "word": "송치",
           "count": 45
         },
         {
-          "word": "피해자",
-          "count": 44
+          "word": "태국",
+          "count": 45
         },
         {
           "word": "세관",
           "count": 44
         },
         {
-          "word": "태국",
-          "count": 41
-        },
-        {
           "word": "단속",
-          "count": 40
+          "count": 42
         },
         {
           "word": "사범",
@@ -1553,18 +1553,22 @@
         },
         {
           "word": "판매",
-          "count": 37
+          "count": 39
+        },
+        {
+          "word": "외국인",
+          "count": 38
         },
         {
           "word": "화물",
           "count": 37
         },
         {
-          "word": "은닉",
-          "count": 35
+          "word": "혐의",
+          "count": 36
         },
         {
-          "word": "혐의",
+          "word": "은닉",
           "count": 35
         },
         {
@@ -1580,10 +1584,6 @@
           "count": 33
         },
         {
-          "word": "외국인",
-          "count": 33
-        },
-        {
           "word": "경찰청",
           "count": 32
         },
@@ -1593,19 +1593,23 @@
         },
         {
           "word": "작전",
-          "count": 29
+          "count": 31
+        },
+        {
+          "word": "총책",
+          "count": 27
+        },
+        {
+          "word": "해상",
+          "count": 27
+        },
+        {
+          "word": "시가",
+          "count": 26
         },
         {
           "word": "차량",
           "count": 25
-        },
-        {
-          "word": "총책",
-          "count": 25
-        },
-        {
-          "word": "시가",
-          "count": 24
         },
         {
           "word": "텔레그램",
@@ -1648,10 +1652,6 @@
           "count": 18
         },
         {
-          "word": "해상",
-          "count": 18
-        },
-        {
           "word": "밀매",
           "count": 17
         },
@@ -1661,11 +1661,15 @@
         },
         {
           "word": "메스암페타민",
-          "count": 16
+          "count": 17
         },
         {
           "word": "공급",
-          "count": 15
+          "count": 17
+        },
+        {
+          "word": "야바",
+          "count": 17
         },
         {
           "word": "LSD",
@@ -1676,15 +1680,19 @@
           "count": 14
         },
         {
+          "word": "신종",
+          "count": 14
+        },
+        {
           "word": "항공",
           "count": 13
         },
         {
-          "word": "단계",
-          "count": 12
+          "word": "SNS",
+          "count": 13
         },
         {
-          "word": "신종",
+          "word": "단계",
           "count": 12
         },
         {
@@ -1700,8 +1708,12 @@
           "count": 11
         },
         {
-          "word": "SNS",
-          "count": 10
+          "word": "불법",
+          "count": 11
+        },
+        {
+          "word": "선박",
+          "count": 11
         },
         {
           "word": "통과",
@@ -1717,14 +1729,6 @@
         },
         {
           "word": "포함",
-          "count": 9
-        },
-        {
-          "word": "야바",
-          "count": 9
-        },
-        {
-          "word": "불법",
           "count": 9
         },
         {
@@ -1761,10 +1765,6 @@
         },
         {
           "word": "동남아",
-          "count": 8
-        },
-        {
-          "word": "선박",
           "count": 8
         },
         {
@@ -1812,6 +1812,10 @@
           "count": 7
         },
         {
+          "word": "해군",
+          "count": 7
+        },
+        {
           "word": "마약류",
           "count": 6
         },
@@ -1829,10 +1833,6 @@
         },
         {
           "word": "집중",
-          "count": 6
-        },
-        {
-          "word": "청소년",
           "count": 6
         }
       ],
@@ -2247,43 +2247,43 @@
       "issues": [
         {
           "word": "유출",
-          "count": 312
+          "count": 328
         },
         {
           "word": "정보",
-          "count": 279
+          "count": 287
         },
         {
           "word": "해킹",
-          "count": 166
+          "count": 171
         },
         {
           "word": "시스템",
-          "count": 141
+          "count": 147
         },
         {
           "word": "개인",
-          "count": 138
+          "count": 144
         },
         {
           "word": "피해",
-          "count": 130
+          "count": 137
+        },
+        {
+          "word": "고객",
+          "count": 115
         },
         {
           "word": "금융",
           "count": 113
         },
         {
-          "word": "고객",
-          "count": 113
-        },
-        {
           "word": "공격",
-          "count": 107
+          "count": 112
         },
         {
           "word": "피해자",
-          "count": 94
+          "count": 97
         },
         {
           "word": "침해",
@@ -2299,11 +2299,15 @@
         },
         {
           "word": "보안",
-          "count": 63
+          "count": 66
         },
         {
           "word": "접근",
-          "count": 62
+          "count": 66
+        },
+        {
+          "word": "번호",
+          "count": 64
         },
         {
           "word": "FBI",
@@ -2314,20 +2318,16 @@
           "count": 60
         },
         {
+          "word": "외부",
+          "count": 59
+        },
+        {
           "word": "IP",
           "count": 58
         },
         {
-          "word": "외부",
-          "count": 57
-        },
-        {
-          "word": "번호",
-          "count": 56
-        },
-        {
           "word": "취약점",
-          "count": 52
+          "count": 56
         },
         {
           "word": "업체",
@@ -2342,44 +2342,48 @@
           "count": 49
         },
         {
+          "word": "서비스",
+          "count": 43
+        },
+        {
+          "word": "규모",
+          "count": 43
+        },
+        {
+          "word": "사고",
+          "count": 41
+        },
+        {
           "word": "이메일",
           "count": 39
         },
         {
-          "word": "서비스",
-          "count": 39
-        },
-        {
-          "word": "사고",
-          "count": 39
-        },
-        {
           "word": "차단",
-          "count": 37
+          "count": 39
         },
         {
-          "word": "규모",
-          "count": 37
+          "word": "AI",
+          "count": 39
+        },
+        {
+          "word": "계정",
+          "count": 38
         },
         {
           "word": "보이스피싱",
           "count": 36
         },
         {
-          "word": "계정",
-          "count": 36
+          "word": "악용",
+          "count": 35
         },
         {
           "word": "구속",
           "count": 34
         },
         {
-          "word": "악용",
+          "word": "포함",
           "count": 34
-        },
-        {
-          "word": "AI",
-          "count": 33
         },
         {
           "word": "회사",
@@ -2394,10 +2398,6 @@
           "count": 32
         },
         {
-          "word": "포함",
-          "count": 32
-        },
-        {
           "word": "KT",
           "count": 32
         },
@@ -2408,6 +2408,14 @@
         {
           "word": "데이터",
           "count": 31
+        },
+        {
+          "word": "관리",
+          "count": 30
+        },
+        {
+          "word": "접속",
+          "count": 30
         },
         {
           "word": "세탁",
@@ -2426,14 +2434,6 @@
           "count": 28
         },
         {
-          "word": "관리",
-          "count": 28
-        },
-        {
-          "word": "접속",
-          "count": 27
-        },
-        {
           "word": "직원",
           "count": 27
         },
@@ -2443,6 +2443,10 @@
         },
         {
           "word": "국내",
+          "count": 23
+        },
+        {
+          "word": "인증",
           "count": 23
         },
         {
@@ -2456,10 +2460,6 @@
         {
           "word": "송치",
           "count": 21
-        },
-        {
-          "word": "인증",
-          "count": 19
         },
         {
           "word": "국가",
@@ -2494,6 +2494,10 @@
           "count": 15
         },
         {
+          "word": "API",
+          "count": 15
+        },
+        {
           "word": "암호화폐",
           "count": 14
         },
@@ -2514,6 +2518,14 @@
           "count": 14
         },
         {
+          "word": "무단",
+          "count": 14
+        },
+        {
+          "word": "NC",
+          "count": 14
+        },
+        {
           "word": "ISP",
           "count": 13
         },
@@ -2531,10 +2543,6 @@
         },
         {
           "word": "VOC",
-          "count": 12
-        },
-        {
-          "word": "무단",
           "count": 12
         },
         {
@@ -2562,15 +2570,15 @@
           "count": 10
         },
         {
+          "word": "CI",
+          "count": 10
+        },
+        {
           "word": "IITP",
           "count": 9
         },
         {
           "word": "자격",
-          "count": 9
-        },
-        {
-          "word": "API",
           "count": 9
         },
         {
@@ -2635,14 +2643,6 @@
         },
         {
           "word": "해외",
-          "count": 8
-        },
-        {
-          "word": "공시",
-          "count": 8
-        },
-        {
-          "word": "한화생명",
           "count": 8
         }
       ],
@@ -3054,23 +3054,23 @@
       "techs": [
         {
           "word": "DNA",
-          "count": 220
+          "count": 243
         },
         {
           "word": "신원",
-          "count": 102
+          "count": 116
         },
         {
           "word": "사건",
-          "count": 98
+          "count": 101
+        },
+        {
+          "word": "기술",
+          "count": 67
         },
         {
           "word": "FGG",
           "count": 62
-        },
-        {
-          "word": "기술",
-          "count": 60
         },
         {
           "word": "감정",
@@ -3078,23 +3078,27 @@
         },
         {
           "word": "미제",
-          "count": 47
+          "count": 50
+        },
+        {
+          "word": "경찰",
+          "count": 50
         },
         {
           "word": "살인",
-          "count": 42
+          "count": 48
         },
         {
           "word": "발견",
-          "count": 42
+          "count": 47
         },
         {
           "word": "CODIS",
           "count": 41
         },
         {
-          "word": "경찰",
-          "count": 41
+          "word": "계보",
+          "count": 40
         },
         {
           "word": "카운티",
@@ -3109,7 +3113,7 @@
           "count": 33
         },
         {
-          "word": "계보",
+          "word": "대조",
           "count": 33
         },
         {
@@ -3117,11 +3121,11 @@
           "count": 32
         },
         {
-          "word": "대조",
+          "word": "FIGG",
           "count": 29
         },
         {
-          "word": "FIGG",
+          "word": "현장",
           "count": 29
         },
         {
@@ -3129,32 +3133,32 @@
           "count": 28
         },
         {
+          "word": "검사",
+          "count": 28
+        },
+        {
           "word": "미국",
           "count": 27
         },
         {
-          "word": "현장",
-          "count": 26
+          "word": "Othram",
+          "count": 27
         },
         {
-          "word": "검사",
-          "count": 24
+          "word": "유해",
+          "count": 27
+        },
+        {
+          "word": "사망",
+          "count": 25
         },
         {
           "word": "기소",
           "count": 23
         },
         {
-          "word": "사망",
+          "word": "불명",
           "count": 22
-        },
-        {
-          "word": "Othram",
-          "count": 21
-        },
-        {
-          "word": "유해",
-          "count": 21
         },
         {
           "word": "연결",
@@ -3162,7 +3166,7 @@
         },
         {
           "word": "메커니즘",
-          "count": 19
+          "count": 21
         },
         {
           "word": "해결",
@@ -3185,8 +3189,12 @@
           "count": 18
         },
         {
-          "word": "불명",
-          "count": 17
+          "word": "장기",
+          "count": 18
+        },
+        {
+          "word": "당시",
+          "count": 18
         },
         {
           "word": "일치",
@@ -3201,12 +3209,12 @@
           "count": 17
         },
         {
-          "word": "장기",
-          "count": 16
+          "word": "실종",
+          "count": 17
         },
         {
-          "word": "당시",
-          "count": 16
+          "word": "수치",
+          "count": 17
         },
         {
           "word": "혐의",
@@ -3221,15 +3229,7 @@
           "count": 15
         },
         {
-          "word": "실종",
-          "count": 15
-        },
-        {
           "word": "데이터베이스",
-          "count": 15
-        },
-        {
-          "word": "수치",
           "count": 15
         },
         {
@@ -3238,6 +3238,14 @@
         },
         {
           "word": "보존",
+          "count": 14
+        },
+        {
+          "word": "가능",
+          "count": 14
+        },
+        {
+          "word": "시퀀싱",
           "count": 14
         },
         {
@@ -3254,14 +3262,10 @@
         },
         {
           "word": "유전",
-          "count": 12
+          "count": 13
         },
         {
           "word": "매사추세츠",
-          "count": 12
-        },
-        {
-          "word": "가능",
           "count": 12
         },
         {
@@ -3277,19 +3281,15 @@
           "count": 11
         },
         {
+          "word": "추적",
+          "count": 11
+        },
+        {
           "word": "구속",
           "count": 10
         },
         {
           "word": "STR",
-          "count": 10
-        },
-        {
-          "word": "시퀀싱",
-          "count": 10
-        },
-        {
-          "word": "추적",
           "count": 10
         },
         {
@@ -3313,6 +3313,10 @@
           "count": 9
         },
         {
+          "word": "신고",
+          "count": 9
+        },
+        {
           "word": "공소청",
           "count": 8
         },
@@ -3325,15 +3329,19 @@
           "count": 8
         },
         {
+          "word": "WVU",
+          "count": 8
+        },
+        {
+          "word": "여성",
+          "count": 8
+        },
+        {
           "word": "리버사이드",
           "count": 7
         },
         {
           "word": "FBI",
-          "count": 7
-        },
-        {
-          "word": "신고",
           "count": 7
         },
         {
@@ -3437,20 +3445,12 @@
           "count": 5
         },
         {
-          "word": "기록",
-          "count": 4
+          "word": "유전체",
+          "count": 5
         },
         {
-          "word": "유타주",
-          "count": 4
-        },
-        {
-          "word": "치아",
-          "count": 4
-        },
-        {
-          "word": "콜드케이스",
-          "count": 4
+          "word": "제보",
+          "count": 5
         }
       ]
     },
@@ -4272,11 +4272,11 @@
         },
         {
           "word": "검거",
-          "count": 121
+          "count": 125
         },
         {
           "word": "구속",
-          "count": 107
+          "count": 109
         },
         {
           "word": "범죄",
@@ -4284,11 +4284,11 @@
         },
         {
           "word": "피해자",
-          "count": 82
+          "count": 86
         },
         {
           "word": "경찰",
-          "count": 67
+          "count": 70
         },
         {
           "word": "해외",
@@ -4300,27 +4300,27 @@
         },
         {
           "word": "사기",
-          "count": 55
+          "count": 56
         },
         {
           "word": "범행",
-          "count": 53
-        },
-        {
-          "word": "피해",
-          "count": 49
+          "count": 56
         },
         {
           "word": "사건",
-          "count": 49
+          "count": 55
+        },
+        {
+          "word": "피해",
+          "count": 53
+        },
+        {
+          "word": "보이스피싱",
+          "count": 48
         },
         {
           "word": "사이트",
           "count": 47
-        },
-        {
-          "word": "보이스피싱",
-          "count": 45
         },
         {
           "word": "총책",
@@ -4343,19 +4343,23 @@
           "count": 36
         },
         {
+          "word": "대상",
+          "count": 34
+        },
+        {
           "word": "조직원",
           "count": 33
         },
         {
           "word": "혐의",
-          "count": 32
-        },
-        {
-          "word": "대상",
-          "count": 32
+          "count": 33
         },
         {
           "word": "송치",
+          "count": 31
+        },
+        {
+          "word": "요약",
           "count": 31
         },
         {
@@ -4371,15 +4375,11 @@
           "count": 30
         },
         {
-          "word": "요약",
-          "count": 30
+          "word": "특성",
+          "count": 27
         },
         {
           "word": "자금",
-          "count": 26
-        },
-        {
-          "word": "특성",
           "count": 26
         },
         {
@@ -4395,15 +4395,15 @@
           "count": 21
         },
         {
+          "word": "현금",
+          "count": 21
+        },
+        {
           "word": "대포",
           "count": 20
         },
         {
           "word": "드론",
-          "count": 18
-        },
-        {
-          "word": "현금",
           "count": 18
         },
         {
@@ -4440,7 +4440,7 @@
         },
         {
           "word": "피해액",
-          "count": 14
+          "count": 15
         },
         {
           "word": "APK",
@@ -4459,6 +4459,10 @@
           "count": 14
         },
         {
+          "word": "체포",
+          "count": 14
+        },
+        {
           "word": "관리",
           "count": 13
         },
@@ -4471,19 +4475,19 @@
           "count": 13
         },
         {
+          "word": "추적",
+          "count": 13
+        },
+        {
+          "word": "외국인",
+          "count": 13
+        },
+        {
           "word": "골드",
           "count": 12
         },
         {
           "word": "차량",
-          "count": 12
-        },
-        {
-          "word": "추적",
-          "count": 12
-        },
-        {
-          "word": "체포",
           "count": 12
         },
         {
@@ -4531,6 +4535,14 @@
           "count": 10
         },
         {
+          "word": "경찰서",
+          "count": 10
+        },
+        {
+          "word": "수거책",
+          "count": 10
+        },
+        {
           "word": "제작",
           "count": 9
         },
@@ -4559,10 +4571,6 @@
           "count": 9
         },
         {
-          "word": "경찰서",
-          "count": 9
-        },
-        {
           "word": "국제",
           "count": 9
         },
@@ -4572,10 +4580,6 @@
         },
         {
           "word": "스페인",
-          "count": 8
-        },
-        {
-          "word": "외국인",
           "count": 8
         },
         {
@@ -4623,6 +4627,10 @@
           "count": 7
         },
         {
+          "word": "김제",
+          "count": 7
+        },
+        {
           "word": "동포",
           "count": 6
         },
@@ -4632,10 +4640,6 @@
         },
         {
           "word": "협박",
-          "count": 6
-        },
-        {
-          "word": "수거책",
           "count": 6
         },
         {
@@ -4660,10 +4664,6 @@
         },
         {
           "word": "카메라",
-          "count": 6
-        },
-        {
-          "word": "허위",
           "count": 6
         }
       ],
