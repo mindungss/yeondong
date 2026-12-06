@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "period": "최근 7일",
   "domains": [
     {
       "domain": "💊 마약",
-      "count": 9
+      "count": 8
     },
     {
       "domain": "🔐 사이버 보안",
-      "count": 7
+      "count": 8
     },
     {
       "domain": "🤖 AI",
@@ -16,7 +16,7 @@
     },
     {
       "domain": "🌐 국제 치안",
-      "count": 3
+      "count": 4
     },
     {
       "domain": "🚓 신종 범죄",
@@ -24,11 +24,11 @@
     },
     {
       "domain": "🚗 교통",
-      "count": 1
+      "count": 2
     },
     {
       "domain": "📜 법·제도",
-      "count": 1
+      "count": 2
     },
     {
       "domain": "🧬 과학 수사",
