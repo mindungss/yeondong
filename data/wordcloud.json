@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "domains": {
     "🤖 AI": {
       "issues": [
         {
           "word": "AI",
-          "count": 143
+          "count": 149
         },
         {
           "word": "딥페이크",
@@ -13,38 +13,38 @@
         },
         {
           "word": "피해자",
-          "count": 62
+          "count": 63
         },
         {
           "word": "경찰",
-          "count": 51
-        },
-        {
-          "word": "유포",
-          "count": 45
+          "count": 58
         },
         {
           "word": "사진",
-          "count": 42
+          "count": 48
+        },
+        {
+          "word": "유포",
+          "count": 47
         },
         {
           "word": "SNS",
-          "count": 41
+          "count": 42
         },
         {
           "word": "범행",
-          "count": 40
+          "count": 41
         },
         {
           "word": "검거",
           "count": 39
         },
         {
-          "word": "혐의",
-          "count": 36
+          "word": "체포",
+          "count": 37
         },
         {
-          "word": "체포",
+          "word": "혐의",
           "count": 36
         },
         {
@@ -65,7 +65,7 @@
         },
         {
           "word": "범죄",
-          "count": 28
+          "count": 31
         },
         {
           "word": "송치",
@@ -88,6 +88,10 @@
           "count": 23
         },
         {
+          "word": "기소",
+          "count": 21
+        },
+        {
           "word": "사이트",
           "count": 20
         },
@@ -97,14 +101,22 @@
         },
         {
           "word": "피해",
-          "count": 19
+          "count": 20
+        },
+        {
+          "word": "허위",
+          "count": 20
+        },
+        {
+          "word": "남성",
+          "count": 18
+        },
+        {
+          "word": "사건",
+          "count": 18
         },
         {
           "word": "인식",
-          "count": 17
-        },
-        {
-          "word": "기소",
           "count": 17
         },
         {
@@ -120,11 +132,15 @@
           "count": 16
         },
         {
-          "word": "남성",
+          "word": "착취",
           "count": 16
         },
         {
-          "word": "착취",
+          "word": "생성",
+          "count": 16
+        },
+        {
+          "word": "가짜",
           "count": 16
         },
         {
@@ -132,15 +148,7 @@
           "count": 15
         },
         {
-          "word": "허위",
-          "count": 15
-        },
-        {
           "word": "국가",
-          "count": 14
-        },
-        {
-          "word": "생성",
           "count": 14
         },
         {
@@ -173,10 +181,6 @@
         },
         {
           "word": "영장",
-          "count": 12
-        },
-        {
-          "word": "가짜",
           "count": 12
         },
         {
@@ -228,10 +232,6 @@
           "count": 11
         },
         {
-          "word": "사건",
-          "count": 11
-        },
-        {
           "word": "사용",
           "count": 10
         },
@@ -264,6 +264,10 @@
           "count": 9
         },
         {
+          "word": "센터",
+          "count": 9
+        },
+        {
           "word": "탐지",
           "count": 8
         },
@@ -280,7 +284,7 @@
           "count": 8
         },
         {
-          "word": "센터",
+          "word": "대학",
           "count": 8
         },
         {
@@ -376,6 +380,14 @@
           "count": 6
         },
         {
+          "word": "스와팅",
+          "count": 6
+        },
+        {
+          "word": "신고",
+          "count": 6
+        },
+        {
           "word": "보이스피싱",
           "count": 5
         },
@@ -389,18 +401,6 @@
         },
         {
           "word": "확정",
-          "count": 5
-        },
-        {
-          "word": "대학",
-          "count": 5
-        },
-        {
-          "word": "수능",
-          "count": 5
-        },
-        {
-          "word": "시험장",
           "count": 5
         }
       ],
@@ -1437,35 +1437,35 @@
       "issues": [
         {
           "word": "마약",
-          "count": 358
+          "count": 362
         },
         {
           "word": "kg",
-          "count": 213
+          "count": 221
         },
         {
           "word": "압수",
-          "count": 178
+          "count": 182
         },
         {
           "word": "검거",
-          "count": 140
+          "count": 141
         },
         {
           "word": "유통",
-          "count": 129
+          "count": 133
         },
         {
           "word": "체포",
-          "count": 115
+          "count": 120
+        },
+        {
+          "word": "적발",
+          "count": 112
         },
         {
           "word": "필로폰",
           "count": 111
-        },
-        {
-          "word": "적발",
-          "count": 110
         },
         {
           "word": "구속",
@@ -1477,7 +1477,7 @@
         },
         {
           "word": "코카인",
-          "count": 108
+          "count": 109
         },
         {
           "word": "반입",
@@ -1485,34 +1485,34 @@
         },
         {
           "word": "경로",
-          "count": 94
+          "count": 95
         },
         {
           "word": "경찰",
-          "count": 83
+          "count": 86
         },
         {
           "word": "사건",
-          "count": 82
+          "count": 83
         },
         {
           "word": "대상",
-          "count": 79
+          "count": 80
         },
         {
           "word": "대마",
-          "count": 69
-        },
-        {
-          "word": "투약",
-          "count": 67
+          "count": 70
         },
         {
           "word": "국제",
-          "count": 67
+          "count": 69
         },
         {
           "word": "요약",
+          "count": 68
+        },
+        {
+          "word": "투약",
           "count": 67
         },
         {
@@ -1529,7 +1529,7 @@
         },
         {
           "word": "피해자",
-          "count": 54
+          "count": 55
         },
         {
           "word": "세관",
@@ -1565,7 +1565,7 @@
         },
         {
           "word": "외국인",
-          "count": 43
+          "count": 46
         },
         {
           "word": "작전",
@@ -1604,24 +1604,24 @@
           "count": 35
         },
         {
+          "word": "제조",
+          "count": 34
+        },
+        {
           "word": "해상",
           "count": 32
         },
         {
           "word": "총책",
-          "count": 30
-        },
-        {
-          "word": "제조",
-          "count": 28
+          "count": 31
         },
         {
           "word": "공급",
-          "count": 28
+          "count": 30
         },
         {
           "word": "메스암페타민",
-          "count": 28
+          "count": 29
         },
         {
           "word": "최대",
@@ -1630,6 +1630,10 @@
         {
           "word": "텔레그램",
           "count": 25
+        },
+        {
+          "word": "인도",
+          "count": 24
         },
         {
           "word": "케타민",
@@ -1650,10 +1654,6 @@
         {
           "word": "베트남",
           "count": 21
-        },
-        {
-          "word": "인도",
-          "count": 20
         },
         {
           "word": "서울",
@@ -1696,6 +1696,10 @@
           "count": 14
         },
         {
+          "word": "포함",
+          "count": 14
+        },
+        {
           "word": "항공",
           "count": 13
         },
@@ -1710,10 +1714,6 @@
         {
           "word": "전년",
           "count": 13
-        },
-        {
-          "word": "포함",
-          "count": 12
         },
         {
           "word": "헤로인",
@@ -2247,11 +2247,11 @@
       "issues": [
         {
           "word": "유출",
-          "count": 395
+          "count": 405
         },
         {
           "word": "정보",
-          "count": 343
+          "count": 351
         },
         {
           "word": "해킹",
@@ -2259,23 +2259,23 @@
         },
         {
           "word": "피해",
-          "count": 173
+          "count": 175
         },
         {
           "word": "개인",
-          "count": 169
+          "count": 174
         },
         {
           "word": "시스템",
-          "count": 166
+          "count": 168
         },
         {
           "word": "공격",
-          "count": 149
+          "count": 152
         },
         {
           "word": "고객",
-          "count": 141
+          "count": 147
         },
         {
           "word": "금융",
@@ -2283,31 +2283,35 @@
         },
         {
           "word": "번호",
-          "count": 113
+          "count": 119
         },
         {
           "word": "피해자",
-          "count": 109
-        },
-        {
-          "word": "조직",
-          "count": 97
+          "count": 111
         },
         {
           "word": "침해",
-          "count": 95
+          "count": 101
+        },
+        {
+          "word": "조직",
+          "count": 100
         },
         {
           "word": "외부",
-          "count": 79
+          "count": 82
         },
         {
           "word": "보안",
-          "count": 76
+          "count": 79
         },
         {
           "word": "접근",
-          "count": 75
+          "count": 78
+        },
+        {
+          "word": "취약점",
+          "count": 71
         },
         {
           "word": "검거",
@@ -2315,11 +2319,11 @@
         },
         {
           "word": "탈취",
-          "count": 66
+          "count": 68
         },
         {
-          "word": "취약점",
-          "count": 66
+          "word": "서버",
+          "count": 68
         },
         {
           "word": "FBI",
@@ -2338,11 +2342,11 @@
           "count": 58
         },
         {
-          "word": "서버",
-          "count": 56
+          "word": "AI",
+          "count": 52
         },
         {
-          "word": "AI",
+          "word": "서비스",
           "count": 52
         },
         {
@@ -2350,36 +2354,36 @@
           "count": 51
         },
         {
+          "word": "랜섬웨어",
+          "count": 51
+        },
+        {
           "word": "사고",
           "count": 50
         },
         {
-          "word": "서비스",
-          "count": 49
-        },
-        {
           "word": "차단",
-          "count": 48
-        },
-        {
-          "word": "랜섬웨어",
-          "count": 45
+          "count": 50
         },
         {
           "word": "포함",
-          "count": 44
+          "count": 47
+        },
+        {
+          "word": "악용",
+          "count": 46
         },
         {
           "word": "이메일",
           "count": 43
         },
         {
-          "word": "직원",
-          "count": 42
+          "word": "계정",
+          "count": 43
         },
         {
-          "word": "계정",
-          "count": 41
+          "word": "직원",
+          "count": 42
         },
         {
           "word": "사이트",
@@ -2390,12 +2394,12 @@
           "count": 41
         },
         {
-          "word": "악용",
-          "count": 39
-        },
-        {
           "word": "데이터",
           "count": 38
+        },
+        {
+          "word": "사실",
+          "count": 37
         },
         {
           "word": "보이스피싱",
@@ -2404,10 +2408,6 @@
         {
           "word": "관리",
           "count": 36
-        },
-        {
-          "word": "사실",
-          "count": 35
         },
         {
           "word": "체포",
@@ -2490,6 +2490,10 @@
           "count": 17
         },
         {
+          "word": "무단",
+          "count": 17
+        },
+        {
           "word": "도박",
           "count": 16
         },
@@ -2502,6 +2506,10 @@
           "count": 16
         },
         {
+          "word": "CVE",
+          "count": 16
+        },
+        {
           "word": "토큰",
           "count": 15
         },
@@ -2510,7 +2518,7 @@
           "count": 15
         },
         {
-          "word": "무단",
+          "word": "증명",
           "count": 15
         },
         {
@@ -2519,10 +2527,6 @@
         },
         {
           "word": "북한",
-          "count": 14
-        },
-        {
-          "word": "CVE",
           "count": 14
         },
         {
@@ -2562,15 +2566,15 @@
           "count": 13
         },
         {
-          "word": "증명",
-          "count": 12
-        },
-        {
           "word": "PHP",
           "count": 12
         },
         {
           "word": "VOC",
+          "count": 12
+        },
+        {
+          "word": "CVSS",
           "count": 12
         },
         {
@@ -2602,8 +2606,8 @@
           "count": 11
         },
         {
-          "word": "CVSS",
-          "count": 10
+          "word": "자격",
+          "count": 11
         },
         {
           "word": "유심",
@@ -2623,10 +2627,6 @@
         },
         {
           "word": "IITP",
-          "count": 9
-        },
-        {
-          "word": "자격",
           "count": 9
         },
         {
