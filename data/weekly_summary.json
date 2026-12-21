@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "period": "최근 7일",
   "domains": [
     {
       "domain": "🔐 사이버 보안",
-      "count": 10
+      "count": 12
     },
     {
       "domain": "💊 마약",
@@ -12,11 +12,11 @@
     },
     {
       "domain": "🌐 국제 치안",
-      "count": 5
+      "count": 6
     },
     {
       "domain": "🚓 신종 범죄",
-      "count": 5
+      "count": 6
     },
     {
       "domain": "🤖 AI",
