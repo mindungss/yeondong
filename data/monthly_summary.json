@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-27",
-  "period": "2026-11-25 ~ 2026-12-25",
+  "updated": "2026-12-28",
+  "period": "2026-11-28 ~ 2026-12-28",
   "top3": [
     {
       "rank": 1,
       "domain": "🔐 사이버 보안",
-      "count": 35
+      "count": 31
     },
     {
       "rank": 2,
       "domain": "💊 마약",
-      "count": 31
+      "count": 26
     },
     {
       "rank": 3,
       "domain": "🌐 국제 치안",
-      "count": 20
+      "count": 18
     }
   ]
 }
