@@ -1,14 +1,30 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "period": "최근 7일",
   "domains": [
     {
+      "domain": "💊 마약",
+      "count": 2
+    },
+    {
+      "domain": "📜 법·제도",
+      "count": 2
+    },
+    {
+      "domain": "🔐 사이버 보안",
+      "count": 2
+    },
+    {
       "domain": "🤖 AI",
-      "count": 0
+      "count": 1
     },
     {
       "domain": "🌐 국제 치안",
-      "count": 0
+      "count": 1
+    },
+    {
+      "domain": "🏘️ 생활 안전",
+      "count": 1
     },
     {
       "domain": "🧬 과학 수사",
@@ -16,22 +32,6 @@
     },
     {
       "domain": "🚗 교통",
-      "count": 0
-    },
-    {
-      "domain": "💊 마약",
-      "count": 0
-    },
-    {
-      "domain": "📜 법·제도",
-      "count": 0
-    },
-    {
-      "domain": "🔐 사이버 보안",
-      "count": 0
-    },
-    {
-      "domain": "🏘️ 생활 안전",
       "count": 0
     },
     {
